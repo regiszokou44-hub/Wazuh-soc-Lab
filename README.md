@@ -30,7 +30,7 @@ simuler des attaques, vérifier qu'elles sont détectées, puis analyser les ale
 | Hyperviseur | VMware Workstation |
 | Serveur Wazuh | version 4.14.11, Amazon Linux 2023.12.20261119|
 | Machine supervisée | Xubuntu 26.10 avec agent Wazuh |
-| Simulation des attaques | machine hôte, connexion distante via ssh sur la machine cible  |
+| Simulation des attaques | depuis la machine hôte, connexion distante via ssh sur la machine cible  |
 
 ## Détections testées
 
