@@ -69,7 +69,7 @@ le serveur prend moins de place, démarre plus vite, et sa configuration est dé
 
 ## Documentation
 
-- [Migration du serveur Wazuh vers Docker](docs/migration-docker.md) : étapes, configuration de l'agent, problèmes rencontrés
+- [Migration du serveur Wazuh vers Docker](docs/migration_docker.md) : étapes, configuration de l'agent, problèmes rencontrés
 
 ## Auteur
 
@@ -86,4 +86,4 @@ Personal SOC lab built on Wazuh (open-source SIEM): simulate attacks, check that
 - **Tested detections**: SSH brute force (T1110.001), successful login after failures (T1078), sudo usage (T1548.003), real-time file integrity monitoring.
 - **Next steps**: verify active response, more attack scenarios, custom rules, a Python alert-triage module (classic machine learning).
 
-Details: [Docker migration notes](docs/migration-docker.md) (in French).
+Details: [Docker migration notes](docs/migration_docker.md) (in French).
