@@ -1,1 +1,11 @@
+# Certificats générés par wazuh-docker : ne jamais les publier
+**/wazuh_indexer_ssl_certs/
+*.pem
+*.key
 
+# Secrets et configuration locale
+.env
+
+# Données d'alertes exportées et journaux
+*.log
+alerts*.json
