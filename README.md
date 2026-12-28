@@ -15,7 +15,7 @@ simuler des attaques, vérifier qu'elles sont détectées, puis analyser les ale
 ## Architecture
 
 Depuis décembre 2026, le serveur Wazuh ne tourne plus dans une machine virtuelle :
-il est déployé en **conteneurs Docker** sur la machine hôte (voir [Migration vers Docker](docs/migration-docker.md)).
+il est déployé en **conteneurs Docker** sur la machine hôte (voir [Migration vers Docker](docs/migration_docker.md)).
 
     Machine hôte (Windows)
     │
