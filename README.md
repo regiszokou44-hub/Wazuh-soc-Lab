@@ -62,7 +62,7 @@ le serveur prend moins de place, démarre plus vite, et sa configuration est dé
 - ✅ Agent installé sur une VM Xubuntu et connecté au serveur
 - ✅ Détection du brute force SSH, de l'usage de sudo et des modifications de fichiers, avec correspondance MITRE ATT&CK
 - ✅ Migration du serveur vers Docker
-- ⏳ Réponse active (blocage automatique de l'IP après un brute force) : configurée, pas encore vérifiée
+- ⏳ Réponse active (blocage automatique de l'IP après un brute force)
 - ⏳ Ajout d'autres scénarios d'attaque
 - ⏳ Règles de détection personnalisées
 - ⏳ Module Python d'aide au tri des alertes (en développement, dépôt séparé à venir)
